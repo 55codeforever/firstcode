@@ -1,0 +1,9 @@
+default_model = "deepseek/deepseek-v4-flash"
+
+[providers.deepseek]
+type = "deepseek"
+api_key_env = "DEEPSEEK_API_KEY"
+
+[models."deepseek/deepseek-v4-flash"]
+label = "DeepSeek V4 Flash"
+context_window = 1000000
